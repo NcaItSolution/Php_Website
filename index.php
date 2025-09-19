@@ -581,20 +581,24 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['submit'])) {
         <!-- Cards Grid -->
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 40px;">
             <!-- Card 1 -->
-            <div style="background: rgba(255,255,255,0.95); backdrop-filter: blur(20px); border-radius: 24px; padding: 40px; border: 1px solid rgba(255,255,255,0.2); box-shadow: 0 20px 60px rgba(0,0,0,0.1); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); cursor: pointer; transform: translateY(0);" 
-                 onmouseover="this.style.transform='translateY(-12px) scale(1.02)'; this.style.boxShadow='0 40px 80px rgba(0,0,0,0.15)'; this.style.background='rgba(255,255,255,1)';" 
-                 onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 20px 60px rgba(0,0,0,0.1)'; this.style.background='rgba(255,255,255,0.95)';">
-                
-                <div style="display: flex; align-items: flex-start; gap: 24px;">
-                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 32px rgba(102, 126, 234, 0.3); flex-shrink: 0;">
-                        <i class="fa-solid fa-laptop-code" style="color: white; font-size: 32px;"></i>
-                    </div>
-                    <div style="flex: 1;">
-                        <h5 style="font-size: 24px; font-weight: 700; color: #1a202c; margin-bottom: 16px; line-height: 1.3;">Interactive Coding</h5>
-                        <p style="color: #4a5568; font-size: 16px; line-height: 1.7; margin: 0;">Master coding with hands-on lessons, real-world projects & intuitive guidance that accelerates your learning journey.</p>
-                    </div>
-                </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 40px;">
+    <!-- Card 1 -->
+    <div style="background: rgba(255,255,255,0.95); backdrop-filter: blur(20px); border-radius: 24px; padding: 40px; border: 1px solid rgba(255,255,255,0.2); box-shadow: 0 20px 60px rgba(0,0,0,0.1); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); cursor: pointer; transform: translateY(0);" 
+         onmouseover="this.style.transform='translateY(-12px) scale(1.02)'; this.style.boxShadow='0 40px 80px rgba(0,0,0,0.15)'; this.style.background='rgba(255,255,255,1)';" 
+         onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 20px 60px rgba(0,0,0,0.1)'; this.style.background='rgba(255,255,255,0.95)';">
+        
+        <div style="display: flex; align-items: flex-start; gap: 24px;">
+            <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 32px rgba(102, 126, 234, 0.3); flex-shrink: 0;">
+                <i class="fa-solid fa-brain" style="color: white; font-size: 32px;"></i>
             </div>
+            <div style="flex: 1;">
+                <h5 style="font-size: 24px; font-weight: 700; color: #1a202c; margin-bottom: 16px; line-height: 1.3;">AI Based Training</h5>
+                <p style="color: #4a5568; font-size: 16px; line-height: 1.7; margin: 0;">Gain cutting-edge skills with AI-driven learning modules, hands-on projects, and smart tools that adapt to your pace for maximum growth.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
 
             <!-- Card 2 -->
             <div style="background: rgba(255,255,255,0.95); backdrop-filter: blur(20px); border-radius: 24px; padding: 40px; border: 1px solid rgba(255,255,255,0.2); box-shadow: 0 20px 60px rgba(0,0,0,0.1); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); cursor: pointer; transform: translateY(0);" 

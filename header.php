@@ -120,7 +120,7 @@
     <span>NCA IT SOLUTION</span>
            </h2>
 
-                    <p class="fs-6 fw-bold">IT Training & Software Development </p>
+                    <p class="fs-6 fw-bold">Artificial Intelligence-Based Training Center</p>
             </div>
            
         </a>
